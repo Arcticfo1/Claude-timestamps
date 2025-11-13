@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Timestamp Display",
+  "version": "0.1.0",
+  "description": "Displays timestamps for Claude.ai messages",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*",
+        "https://*.claude.ai/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ],
+  "permissions": []
+}
